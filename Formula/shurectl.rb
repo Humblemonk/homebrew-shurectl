@@ -1,8 +1,8 @@
 class Shurectl < Formula
   desc "Terminal UI configurator for Shure USB audio interfaces"
   homepage "https://github.com/Humblemonk/shurectl"
-  url "https://github.com/Humblemonk/shurectl/archive/refs/tags/v2.21.0.tar.gz"
-  sha256 "05af4cee2b454fe4761e193e9c4f38f17f00f69385869858d51dfd367bfe7daa"
+  url "https://github.com/Humblemonk/shurectl/archive/refs/tags/v2.21.1.tar.gz"
+  sha256 "497d1c9d4639ff1664a1b24e3fc9939337e0429229748b4d18c39cdf73cb992e"
   license "GPL-3.0-only"
   head "https://github.com/Humblemonk/shurectl.git", branch: "main"
 
